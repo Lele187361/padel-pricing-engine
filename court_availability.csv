@@ -4235,3 +4235,7 @@ scraped_at,club_name,target_date,court_name,start_time,end_time,price,available
 2027-01-01 20:43:22,Smart Padel Berlin,2027-01-01,Court 1,10:00,11:30,32.0,True
 2027-01-01 20:43:22,Padel Berlin Mitte,2027-01-02,Court 1,10:00,11:30,32.0,True
 2027-01-01 20:43:22,Smart Padel Berlin,2027-01-02,Court 1,10:00,11:30,32.0,True
+2027-01-02 01:51:44,Padel Berlin Mitte,2027-01-02,Court 1,10:00,11:30,32.0,True
+2027-01-02 01:51:44,Smart Padel Berlin,2027-01-02,Court 1,10:00,11:30,32.0,True
+2027-01-02 01:51:44,Padel Berlin Mitte,2027-01-03,Court 1,10:00,11:30,32.0,True
+2027-01-02 01:51:44,Smart Padel Berlin,2027-01-03,Court 1,10:00,11:30,32.0,True
